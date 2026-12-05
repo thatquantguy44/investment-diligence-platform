@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "master": "docs/MASTER_HANDOFF.md",
+  "filesystem": {
+    "include": ["**"],
+    "exclude": [".git", ".handoff-state", ".venv", "__pycache__", ".pytest_cache", ".data", "node_modules", "dist", "build", ".env", ".coverage", "*.egg-info", "*.pyc", "config/variables.yaml", "deploy/dagster/.env"]
+  }
+}

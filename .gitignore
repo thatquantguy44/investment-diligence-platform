@@ -10,3 +10,4 @@ build/
 .env
 /deploy/dagster/.env
 /config/variables.yaml
+.handoff-state/

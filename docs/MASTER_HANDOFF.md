@@ -1,5 +1,69 @@
 # Master Handoff — Investment Diligence Pipelines
 
+This is the canonical project state and priority order. Read the current
+checkpoint and newest entry before work. Specifications own requirements;
+local handoffs and roadmaps defer to this document for project ordering.
+
+The existing pipelines remain at their recorded pilot/prototype boundaries.
+The more recent Spec 0004 handoff records USPTO download failures and source
+throttling; its conditional retry and disabled schedule remain in force.
+Prior live-source evidence is carried forward, not reverified in this task.
+
+## Current checkpoint
+
+Work performed: Implemented canonical Git and filesystem checkpoint tooling, hook chaining, history validation, tests, and contributor documentation.
+Stopping point: Checkpoint enforcement is verified and ready for its first commit; upstream integration scoping follows this checkpoint.
+Highest priority: Scope pinned EGM and agent-skills integration
+Next pickup: Commit the verified handoff system, then inspect upstream sources and design the root agent interface.
+Verification: 156 tests passed (27 handoff tests); 5 manifests, 131 staged Markdown documents, 2 local anchors, and whitespace checks passed. Worktree docs have 3 broken links in unrelated untracked templates; no strict documentation build is configured. No live source checks were run.
+
+## Next up
+
+1. Scope pinned EGM and agent-skills integration
+2. Resume Spec 0004 acceptance only within its recorded source-recovery and analyst-approval conditions
+3. Continue the domain backlog in MASTER_ROADMAP after agent harness setup
+
+<!-- handoff:context:start -->
+{
+  "changed_paths": [
+    ".github/pull_request_template.md",
+    ".github/workflows/quality.yml",
+    ".gitignore",
+    ".handoff.json",
+    "README.md",
+    "docs/CONTRIBUTING_AGENT_WORKFLOW.md",
+    "docs/HANDOFF_WORKFLOW.md",
+    "docs/MASTER_ROADMAP.md",
+    "prompts/master_handoff.md",
+    "scripts/handoff.py",
+    "tests/test_handoff.py"
+  ],
+  "mode": "git",
+  "prior_head": "be684b9a32dda8deeb7af8a147f4de05ca2e4f77",
+  "project_digest": "aeffca987962695b45b5bd5bbf8cf47371ebbe568e90174b9eab08957f9caa60",
+  "recent_commits": [
+    "be684b9a32dda8deeb7af8a147f4de05ca2e4f77 fix: guard signed USPTO artifact redirects",
+    "6546c591f1f48a6b0ba0e4ab9ffd8937928d6389 feat: apply provisional USPTO freshness policy",
+    "34df91ddf3ff4feb09b72ff8ed3c4463e0c66301 feat: bind USPTO refreshes to reviewed evidence",
+    "2aebfdef5e796b9e9bc9921203ad04fe5525f51d Merge pull request #9 from thatquantguy44/feature/dagster-operations",
+    "8b91e062952618721c1f05f9422fbcbcade88ae8 feat: resolve exact USPTO bulk candidate from product detail"
+  ],
+  "reviewed_digest": "26fff68447b441d4b03aaa583d9d8aa3fdfd9c19b3fad53e29c63b0a4bc055b6",
+  "version": 1
+}
+<!-- handoff:context:end -->
+
+## Pre-policy project reference
+
+The following original handoff is retained verbatim as carried-forward context.
+Its priorities and validation counts are historical; use the current checkpoint
+above and newer spec handoffs for the current state.
+
+<details>
+<summary>Original handoff before checkpoint enforcement</summary>
+
+# Master Handoff — Investment Diligence Pipelines
+
 ## Purpose
 
 This repository is the upstream data-pipeline boundary for investment diligence. It owns public-source acquisition, raw capture, normalization, entity resolution, provenance, quality checks, and versioned data products. Downstream QuantSmith-style research agents consume those products but are not dependencies of this repository.
@@ -161,3 +225,16 @@ two USA lithium-ion battery records for 2024 with zero configured-HS-code
 missingness; no data was written by the validation command. The full USPTO
 release ingestion should be checked before running the catalog materialization
 step above.
+
+</details>
+
+## Checkpoint history
+
+<!-- handoff:history -->
+### 2026-12-05T16:33:24Z | handoff-bootstrap
+
+Work performed: Implemented canonical Git and filesystem checkpoint tooling, hook chaining, history validation, tests, and contributor documentation.
+Stopping point: Checkpoint enforcement is verified and ready for its first commit; upstream integration scoping follows this checkpoint.
+Highest priority: Scope pinned EGM and agent-skills integration
+Next pickup: Commit the verified handoff system, then inspect upstream sources and design the root agent interface.
+Verification: 156 tests passed (27 handoff tests); 5 manifests, 131 staged Markdown documents, 2 local anchors, and whitespace checks passed. Worktree docs have 3 broken links in unrelated untracked templates; no strict documentation build is configured. No live source checks were run.

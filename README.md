@@ -94,6 +94,13 @@ PYTHONPATH=src python -m diligence_pipelines.cli validate-docs
 git diff --check
 ```
 
+Read the current checkpoint and newest history entry in the master handoff
+before starting work. Activate checkpoint hooks once per clone with
+`python3 scripts/handoff.py install-hooks`. Every nonempty commit requires a
+complete checkpoint; stage changes, run `python3 scripts/handoff.py refresh-context`,
+then explicitly restage the master. See the
+[handoff workflow](docs/HANDOFF_WORKFLOW.md) for Git, filesystem, and recovery commands.
+
 Pipeline 02 now has a pilot-complete OpenAlex + USPTO/PatentsView slice. See [docs/pipelines/02_technology_talent.md](docs/pipelines/02_technology_talent.md).
 
 Pipeline 04 adds a bounded USAspending public-awards pilot and Pipeline 05 adds a GDELT-backed event-candidate prototype. See [docs/pipelines/04_public_awards.md](docs/pipelines/04_public_awards.md) and [docs/pipelines/05_multilingual_events.md](docs/pipelines/05_multilingual_events.md).

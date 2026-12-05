@@ -4,6 +4,12 @@ This is the cross-spec roadmap for the investment diligence pipeline
 repository. Individual spec roadmaps contain the detailed backlog for that
 spec; this file records sequencing and dependencies across the repository.
 
+The current checkpoint and ordered `Next up` list in
+[the master handoff](MASTER_HANDOFF.md) control the current project order.
+The pipeline sequence below remains the domain backlog. Agent harness setup
+is the current requested work: checkpoint enforcement first, followed by scoping
+pinned EGM and agent-skills sources and a root agent interface.
+
 ## Status legend
 
 - **Complete:** implemented and tested within the current boundary.

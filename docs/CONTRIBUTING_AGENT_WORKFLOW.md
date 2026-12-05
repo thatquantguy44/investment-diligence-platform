@@ -8,7 +8,7 @@ the roadmap and handoff truthful.
 
 An agent must read:
 
-1. [`docs/MASTER_HANDOFF.md`](MASTER_HANDOFF.md)
+1. The current checkpoint and newest entry in [`docs/MASTER_HANDOFF.md`](MASTER_HANDOFF.md).
 2. [`docs/MASTER_ROADMAP.md`](MASTER_ROADMAP.md)
 3. The relevant spec folder’s `HANDOFF.md` and `ROADMAP.md`.
 4. The relevant pipeline and source documentation.
@@ -58,6 +58,19 @@ Every machine-generated change should leave a concise handoff containing:
 - Which roadmap item moved, if any.
 - The recommended next step.
 
-The master handoff is a current-state document, not a historical changelog.
-Historical detail belongs in Git history, issue tracking, or a spec-specific
-design note.
+The master handoff owns current project status, stopping point, verification,
+ordered priorities, and next pickup. Local handoffs and all roadmaps defer to
+that order; specifications remain authoritative for requirements and contracts.
+Its checkpoint history is append-only: prepend a complete entry for every
+nonempty project commit, including documentation and tooling. Keep the five
+current fields equal to the newest entry and the highest priority equal to
+item 1 in `Next up`. Reaffirm unchanged priorities explicitly when appropriate.
+
+Install the repository-local hooks with `python3 scripts/handoff.py install-hooks`.
+They preserve existing author and other executable hook policies. Before each
+commit, stage the intended changes, run `python3 scripts/handoff.py refresh-context`,
+then explicitly restage `docs/MASTER_HANDOFF.md` and run `python3 scripts/handoff.py check`.
+Refresh changes only machine-owned context and does not stage anything.
+
+See [checkpoint commands and recovery](HANDOFF_WORKFLOW.md) for filesystem
+mode, partial staging, history validation, merge/squash rules, and CI limitations.
