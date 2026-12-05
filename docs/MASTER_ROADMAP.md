@@ -7,8 +7,10 @@ spec; this file records sequencing and dependencies across the repository.
 The current checkpoint and ordered `Next up` list in
 [the master handoff](MASTER_HANDOFF.md) control the current project order.
 The pipeline sequence below remains the domain backlog. Agent harness setup
-is the current requested work: checkpoint enforcement first, followed by scoping
-pinned EGM and agent-skills sources and a root agent interface.
+is the current requested work: checkpoint enforcement and the root agent interface
+are implemented, and pinned EGM/agent-skills integration is scoped in
+[the harness plan](AGENT_HARNESS_PLAN.md). Next, audit the existing import
+before implementing verified vendor snapshots and offline pin enforcement.
 
 ## Status legend
 

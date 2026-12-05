@@ -11,44 +11,38 @@ Prior live-source evidence is carried forward, not reverified in this task.
 
 ## Current checkpoint
 
-Work performed: Implemented canonical Git and filesystem checkpoint tooling, hook chaining, history validation, tests, and contributor documentation.
-Stopping point: Checkpoint enforcement is verified and ready for its first commit; upstream integration scoping follows this checkpoint.
-Highest priority: Scope pinned EGM and agent-skills integration
-Next pickup: Commit the verified handoff system, then inspect upstream sources and design the root agent interface.
-Verification: 156 tests passed (27 handoff tests); 5 manifests, 131 staged Markdown documents, 2 local anchors, and whitespace checks passed. Worktree docs have 3 broken links in unrelated untracked templates; no strict documentation build is configured. No live source checks were run.
+Work performed: Committed handoff enforcement as c448a4f, added root AGENTS.md, and scoped pinned EGM and agent-skills vendoring with verified upstream commit/tree candidates.
+Stopping point: The project agent entry point and proposed dependency pins are documented; vendor imports and pin enforcement are not implemented.
+Highest priority: Audit the existing agent-skills import before pinned vendoring
+Next pickup: Follow docs/AGENT_HARNESS_PLAN.md to inventory the existing 0.6.7 bundle and hook configuration, then implement a verified vendor import and offline lock checker.
+Verification: Carried forward 156 passing tests and 53 validated commits from the handoff slice. Proposed dependency JSON, 133 staged Markdown documents, 2 local anchors, and staged whitespace checks passed; upstream package tests and native plugin installs were not run.
 
 ## Next up
 
-1. Scope pinned EGM and agent-skills integration
+1. Audit the existing agent-skills import before pinned vendoring
 2. Resume Spec 0004 acceptance only within its recorded source-recovery and analyst-approval conditions
 3. Continue the domain backlog in MASTER_ROADMAP after agent harness setup
 
 <!-- handoff:context:start -->
 {
   "changed_paths": [
-    ".github/pull_request_template.md",
-    ".github/workflows/quality.yml",
-    ".gitignore",
-    ".handoff.json",
+    ".agents/dependencies.proposed.json",
+    "AGENTS.md",
     "README.md",
-    "docs/CONTRIBUTING_AGENT_WORKFLOW.md",
-    "docs/HANDOFF_WORKFLOW.md",
-    "docs/MASTER_ROADMAP.md",
-    "prompts/master_handoff.md",
-    "scripts/handoff.py",
-    "tests/test_handoff.py"
+    "docs/AGENT_HARNESS_PLAN.md",
+    "docs/MASTER_ROADMAP.md"
   ],
   "mode": "git",
-  "prior_head": "be684b9a32dda8deeb7af8a147f4de05ca2e4f77",
-  "project_digest": "aeffca987962695b45b5bd5bbf8cf47371ebbe568e90174b9eab08957f9caa60",
+  "prior_head": "c448a4f411a0c13b711d55854890a00f1c6ca4f4",
+  "project_digest": "ea3e37d45030639925d794cdc92c08c8b879dc35e9f50c434255ea8dfe6aba76",
   "recent_commits": [
+    "c448a4f411a0c13b711d55854890a00f1c6ca4f4 feat: enforce canonical handoff checkpoints in Git and filesystem modes",
     "be684b9a32dda8deeb7af8a147f4de05ca2e4f77 fix: guard signed USPTO artifact redirects",
     "6546c591f1f48a6b0ba0e4ab9ffd8937928d6389 feat: apply provisional USPTO freshness policy",
     "34df91ddf3ff4feb09b72ff8ed3c4463e0c66301 feat: bind USPTO refreshes to reviewed evidence",
-    "2aebfdef5e796b9e9bc9921203ad04fe5525f51d Merge pull request #9 from thatquantguy44/feature/dagster-operations",
-    "8b91e062952618721c1f05f9422fbcbcade88ae8 feat: resolve exact USPTO bulk candidate from product detail"
+    "2aebfdef5e796b9e9bc9921203ad04fe5525f51d Merge pull request #9 from thatquantguy44/feature/dagster-operations"
   ],
-  "reviewed_digest": "26fff68447b441d4b03aaa583d9d8aa3fdfd9c19b3fad53e29c63b0a4bc055b6",
+  "reviewed_digest": "63775a8425e10a5a70f317d09850b51ba82e2c4105358d094cbb945170e8c55a",
   "version": 1
 }
 <!-- handoff:context:end -->
@@ -231,6 +225,14 @@ step above.
 ## Checkpoint history
 
 <!-- handoff:history -->
+### 2026-12-05T16:39:09Z | harness-integration-scope
+
+Work performed: Committed handoff enforcement as c448a4f, added root AGENTS.md, and scoped pinned EGM and agent-skills vendoring with verified upstream commit/tree candidates.
+Stopping point: The project agent entry point and proposed dependency pins are documented; vendor imports and pin enforcement are not implemented.
+Highest priority: Audit the existing agent-skills import before pinned vendoring
+Next pickup: Follow docs/AGENT_HARNESS_PLAN.md to inventory the existing 0.6.7 bundle and hook configuration, then implement a verified vendor import and offline lock checker.
+Verification: Carried forward 156 passing tests and 53 validated commits from the handoff slice. Proposed dependency JSON, 133 staged Markdown documents, 2 local anchors, and staged whitespace checks passed; upstream package tests and native plugin installs were not run.
+
 ### 2026-12-05T16:33:24Z | handoff-bootstrap
 
 Work performed: Implemented canonical Git and filesystem checkpoint tooling, hook chaining, history validation, tests, and contributor documentation.

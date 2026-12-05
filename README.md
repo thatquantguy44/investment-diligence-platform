@@ -2,6 +2,9 @@
 
 Modular, source-backed data pipelines for investment diligence. The repository owns source capture, normalization, entity resolution, provenance, quality gates, and versioned data-product contracts. Downstream research systems consume published products through those contracts; they are not imported here.
 
+Coding agents start with [AGENTS.md](AGENTS.md). Proposed pinned EGM and
+agent-skills integration is scoped in [the harness plan](docs/AGENT_HARNESS_PLAN.md).
+
 ## Status
 
 The foundation and Pipeline 01 pilot are in place. Pipeline 01 can fetch a bounded SEC EDGAR watchlist, optionally enrich entries with GLEIF LEI records, preserve raw responses, normalize entities and aliases, run quality checks, and publish versioned product manifests. Local fixture replay remains available for deterministic tests.

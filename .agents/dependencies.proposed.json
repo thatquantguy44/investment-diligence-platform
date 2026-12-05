@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "status": "proposed_not_installed",
+  "verified_on": "2026-12-05",
+  "delivery": "vendored_full_source_snapshots",
+  "scope_document": "docs/AGENT_HARNESS_PLAN.md",
+  "dependencies": {
+    "elephant-goldfish-model": {
+      "repository": "https://github.com/google/elephant-goldfish-model",
+      "commit": "76a453e766cc4c1db443304fce8d93254bb95dbd",
+      "git_tree": "ba4fd1fda012900c8a491acd041bc23fecafb3c9",
+      "observed_plugin_version": "0.2.0",
+      "license": "Apache-2.0",
+      "proposed_path": ".agents/vendor/elephant-goldfish-model",
+      "commit_evidence": "https://github.com/google/elephant-goldfish-model/commit/76a453e766cc4c1db443304fce8d93254bb95dbd"
+    },
+    "agent-skills": {
+      "repository": "https://github.com/addyosmani/agent-skills",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "git_tree": "d9b36ad1856d20ce20eda8dbb880e0d21da0522d",
+      "observed_plugin_version": "0.6.19",
+      "license": "MIT",
+      "proposed_path": ".agents/vendor/agent-skills",
+      "commit_evidence": "https://github.com/addyosmani/agent-skills/commit/57d90c8b288b6d87787e6451f24af6e095ef4488"
+    }
+  },
+  "existing_agent_skills": {
+    "path": ".agents",
+    "host_import_commit": "7c2f0f2eef31cf0d09fdceaf6f7188de073b8899",
+    "observed_plugin_version": "0.6.7",
+    "upstream_commit": null,
+    "upstream_commit_status": "not_recorded_at_import",
+    "tracked_file_count_before_this_scope": 188,
+    "comparison_to_candidate": {
+      "identical_paths_and_blobs": 70,
+      "same_paths_with_different_blobs": 117,
+      "existing_only_paths": ["hooks/hooks.json"],
+      "candidate_only_paths": 103,
+      "interpretation": "Differences against the candidate do not establish which changes were locally authored."
+    }
+  }
+}
